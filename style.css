@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Teal500: hsl(179, 62%, 43%);
+    --Green400: hsl(71, 73%, 54%);
+    --Teal100: hsl(204, 43%, 93%);
+    --Gray500: hsl(218, 22%, 67%);
+}
+
+body {
+    background-color: white;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+    font-family: "Karla", sans-serif;
+    font-optical-sizing: auto;
+    background-color: rgb(180, 168, 168);
+
+
+}
+
+.card {
+    max-width: 635px;
+    width: 100%;
+    margin: auto;
+    background-color: white;
+    overflow: hidden;
+    border-radius: 6px;
+
+}
+
+.card .topsection {
+    padding: 15px;
+
+}
+
+.card .topsection h2{
+    color: var(--Teal500);
+    padding: 8px;
+
+}
+.card .topsection h3{
+    color: var(--Green400);
+    padding: 8px;
+    font-weight: 700;
+
+}
+.card .topsection p{
+    color: var(--Gray500);
+    padding: 8px;
+}
+
+.card .bottom{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 0;
+    
+}
+.card .bottom .left{
+    color: white;
+    display: flex;
+    flex-direction: column;
+     background: hsl(179, 62%, 38%); 
+     padding: 20px;
+     width: 100%;
+     gap: 8px;
+    
+}
+.card .bottom .left h4{
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    align-self: flex-start;
+
+
+}
+.card .bottom .left p{
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    margin-bottom: 10px;
+    align-self: flex-start;
+
+}
+.card .bottom .left p .ammount{
+    font-size: 2.2rem;
+}
+.card .bottom .left p .period{
+    color: var(--Gray500);
+}
+.card .bottom .left .panel{
+    color: var(--Teal100);
+    margin-bottom: 10px;
+}
+.card .bottom .left .btn{
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 1rem;
+    border: none;
+    background-color: var(--Green400);
+    color: white;
+}
+
+.card .bottom .right{
+    color: white;
+    background-color: hsl(179, 47%, 48%);
+    padding: 18px;
+}
+.card .bottom .right h3{
+    padding:8px 0;
+    font-weight: 700;
+    font-size: 1.3rem;
+
+}
+.card .bottom .right ul{
+    list-style: none;
+}
+.card .bottom .right ul li{
+    margin-bottom: 2px;
+    font-size: 1rem;
+    color:var(--Teal100);
+}
+
+
+.attribution{
+    margin-bottom: 10px;
+}
+
