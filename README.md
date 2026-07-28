@@ -6,7 +6,7 @@ This is my solution to the Single Price Grid Component challenge on Frontend Men
 
 ## 🔗 Links
 
-- Solution URL: (add your GitHub repo link here)
+- Solution URL: https://github.com/hamzamkhalil314-bit/Single-Price-Grid.git
 - Live Site URL: (add your GitHub Pages link here)
 
 ## 🛠️ Built With
