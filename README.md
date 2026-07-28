@@ -50,8 +50,8 @@ As I continue learning, I plan to:
 
 ## 👨‍💻 Author
 
-- GitHub - [@your-github-username](https://github.com/your-github-username)
-- Frontend Mentor - [@your-frontendmentor-username](https://www.frontendmentor.io/profile/your-frontendmentor-username)
+- GitHub - hamzamkhalil314-bit
+- Frontend Mentor https://www.frontendmentor.io?ref=challenge
 
 ## 🙏 Acknowledgements
 
